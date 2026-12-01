@@ -1,6 +1,6 @@
 # Publicaçêo concluída — 2026-10-05
 
-Curso v6 e guia em PT/EN/ES: https://linnoff88-dev.github.io/arckhe-/
+Curso v6 e guia em PT/EN/ES: https://linnoff88-dev.github.io/arckhe-motion-echo-portraits/arckhe-/
 
 Ficha do portal: https://www.ARCKHÉ AI/cursos/319-motion-echo-v6-retratos-com-eco-de-movimento/
 

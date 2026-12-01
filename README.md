@@ -1,36 +1,25 @@
-ï»¿# Motion Echo Portraits
+[![arckhe-motion-echo-portraits — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-motion-echo-portraits/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+# Motion Echo Portraits
 
+![Eco fantasma violeta](guia/assets/violeta.png) | ![Dissolução de ciano](guia/assets/ciano.png) | ![Arraste de pixel escarlate](guia/assets/escarlate.png) | ![Rotação em azul elétrico](guia/assets/azul.png)
 
-![Eco fantasma violeta](guia/assets/violeta.png) | ![DissoluêÂ§êÂ£o de ciano](guia/assets/ciano.png) | ![Arraste de pixel escarlate](guia/assets/escarlate.png) | ![RotaêÂ§êÂ£o em azul elêÂ©trico](guia/assets/azul.png)
+**[Português](README.md) · [English](README.en.md) · [Español](README.es.md)**
 
-**[PortuguêÂªs](README.md) êÂ· [English](README.en.md) êÂ· [EspaêÂ±ol](README.es.md)**
+Guia aberto de retratos com eco de movimento: referência, quatro direções neon, prompts originais, revisão e prática de uma série editorial.
 
-Guia aberto de retratos com eco de movimento: referêÂªncia, quatro direêÂ§êÂµes neon, prompts originais, revisêÂ£o e prêÂ¡tica de uma sêÂ©rie editorial.
+[Guia de uso](https://linnoff88-dev.github.io/arckhe-motion-echo-portraits/guia/)
 
-[Guia de uso](https://linnoff88-dev.github.io/arckhe-/guia/)
+Abra `guia/index.html` no navegador para leitura local. Copiar prompts funciona em HTTPS ou localhost; quando indisponível, o texto é selecionado para cópia manual. Anotações e tema usam armazenamento local do navegador.
 
-Abra `guia/index.html` no navegador para leitura local. Copiar prompts funciona em HTTPS ou localhost; quando indisponêÂ­vel, o texto êÂ© selecionado para cêÂ³pia manual. AnotaêÂ§êÂµes e tema usam armazenamento local do navegador.
+O site é estático e não envia fotos nem chama geradores. Os quatro prompts originais em inglês foram fornecidos pelo usuário a partir do guia AVCC · AI Video Creators. As explicações e exercícios são complementos ARCKHÉ AI. Ainda não foram testados por geração nesta entrega.
 
-O site êÂ© estêÂ¡tico e nêÂ£o envia fotos nem chama geradores. Os quatro prompts originais em inglêÂªs foram fornecidos pelo usuêÂ¡rio a partir do guia AVCC êÂ· AI Video Creators. As explicaêÂ§êÂµes e exercêÂ­cios sêÂ£o complementos ARCKHÉ. Ainda nêÂ£o foram testados por geraêÂ§êÂ£o nesta entrega.
-
-VersêÂ£o: 1.1.0.
+Versão: 1.1.0.
 
 ## Curso v6
 
-[Curso v6](https://linnoff88-dev.github.io/arckhe-/landing.html) êÂ· 4 aulas prêÂ¡ticas.
+[Curso v6](https://linnoff88-dev.github.io/arckhe-motion-echo-portraits/landing.html) · 4 aulas práticas.
 
 ## Mais no ARCKHÉ AI
 
-[Ver a ficha no ARCKHÉ AI](https://www.ARCKHÉ AI/cursos/319-motion-echo-v6-retratos-com-eco-de-movimento/)
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+[Ver a ficha no ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-motion-echo-portraits/cursos/319-motion-echo-v6-retratos-com-eco-de-movimento/)

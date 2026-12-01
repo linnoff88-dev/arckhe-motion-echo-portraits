@@ -6,7 +6,7 @@
 
 Guía abierta de retratos con eco de movimiento: referencia, cuatro propuestas de neón, prompts originales, revisión y práctica de una serie editorial.
 
-[Guía de uso](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[Guía de uso](https://linnoff88-dev.github.io/arckhe-motion-echo-portraits/guia/es/)
 
 Abre `guia/es/index.html` en el navegador para leerla de forma local. La copia de prompts funciona en HTTPS o localhost; cuando no está disponible, el texto se selecciona para copiarlo manualmente. Las notas y el tema usan el almacenamiento local del navegador.
 
@@ -16,7 +16,7 @@ Versión: 1.1.0.
 
 ## Curso v6
 
-[Curso v6](https://linnoff88-dev.github.io/arckhe-/es/landing.html) · 4 clases prácticas.
+[Curso v6](https://linnoff88-dev.github.io/arckhe-motion-echo-portraits/arckhe-/es/landing.html) · 4 clases prácticas.
 
 ## Más en ARCKHÉ AI
 

@@ -6,7 +6,7 @@
 
 An open guide to motion echo portraits: reference photos, four neon directions, original prompts, review and practice creating an editorial series.
 
-[User guide](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[User guide](https://linnoff88-dev.github.io/arckhe-motion-echo-portraits/guia/en/)
 
 Open `guia/en/index.html` in a browser to read locally. Copying prompts works over HTTPS or localhost; when unavailable, the text is selected for manual copying. Notes and theme use the browser’s local storage.
 
@@ -16,7 +16,7 @@ Version: 1.1.0.
 
 ## v6 course
 
-[v6 course](https://linnoff88-dev.github.io/arckhe-/en/landing.html) · 4 practical lessons.
+[v6 course](https://linnoff88-dev.github.io/arckhe-motion-echo-portraits/arckhe-/en/landing.html) · 4 practical lessons.
 
 ## More on ARCKHÉ AI
 

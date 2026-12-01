@@ -17,7 +17,7 @@ for lang in ['pt','en','es']:
   a=soup.new_tag('a',href='../landing.html' if lang=='pt' else '../../'+lang+'/landing.html');a['class']='btn ghost';a['id']='course-link';a.string={'pt':'Fazer o curso v6','en':'Take the v6 course','es':'Hacer el curso v6'}[lang];soup.select_one('.cta').append(a)
  for node in soup.find_all(string=lambda t:t and 'v1.0.0' in t):node.replace_with(node.replace('v1.0.0','v1.1.0'))
  guide.write_text(str(soup))
- readme=r/('README.md' if lang=='pt' else 'README.'+lang+'.md');txt=readme.read_text();title={'pt':'Curso v6','en':'v6 course','es':'Curso v6'}[lang];link='https://linnoff88-dev.github.io/arckhe-/'+('' if lang=='pt' else lang+'/')+'landing.html'
+ readme=r/('README.md' if lang=='pt' else 'README.'+lang+'.md');txt=readme.read_text();title={'pt':'Curso v6','en':'v6 course','es':'Curso v6'}[lang];link='https://linnoff88-dev.github.io/arckhe-motion-echo-portraits/arckhe-/'+('' if lang=='pt' else lang+'/')+'landing.html'
  if '## '+title not in txt:txt+='\n## '+title+'\n\n['+title+']('+link+') · 4 '+({'pt':'aulas práticas','en':'practical lessons','es':'clases prácticas'}[lang])+'.\n'
  txt=txt.replace('1.0.0','1.1.0');readme.write_text(txt)
 print('Links curso↔guia, seletor interno e READMEs atualizados nos3idiomas.')
