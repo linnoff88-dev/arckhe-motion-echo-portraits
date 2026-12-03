@@ -20,4 +20,4 @@ Versión: 1.1.0.
 
 ## Más en ARCKHÉ AI
 
-[Ver el curso en ARCKHÉ AI](https://www.ARCKHÉ AI/cursos/319-motion-echo-v6-retratos-com-eco-de-movimento/)
+[Ver el curso en ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)
