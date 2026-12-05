@@ -16,7 +16,7 @@ Version: 1.1.0.
 
 ## v6 course
 
-[v6 course](https://linnoff88-dev.github.io/arckhe-motion-echo-portraits/arckhe-/en/landing.html) · 4 practical lessons.
+[v6 course](https://linnoff88-dev.github.io/arckhe-motion-echo-portraits/en/landing.html) · 4 practical lessons.
 
 ## More on ARCKHÉ AI
 
