@@ -1,4 +1,4 @@
-[![arckhe-motion-echo-portraits — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-motion-echo-portraits/)
+[![arckhe-motion-echo-portraits — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-motion-echo-portraits/guia/)
 
 # Motion Echo Portraits
 
@@ -22,4 +22,4 @@ Versão: 1.1.0.
 
 ## Mais no ARCKHÉ AI
 
-[Ver a ficha no ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-motion-echo-portraits/)
+[Ver a ficha no ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-motion-echo-portraits/guia/)
